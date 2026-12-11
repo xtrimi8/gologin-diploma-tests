@@ -1,6 +1,9 @@
 from typing import Any
 import requests
 from config import BASE_URL, TOKEN
+import pytest
+
+pytestmark = pytest.mark.api
 
 
 def test_update_many_profiles_proxies() -> None:

@@ -2,6 +2,8 @@ import pytest
 from selenium.webdriver.chrome.webdriver import WebDriver
 from pages.profiles_page import ProfilesPage
 
+pytestmark = pytest.mark.ui
+
 
 @pytest.mark.parametrize("country", ["United States", "Germany"])
 def test_select_builtin_proxy(driver: WebDriver, country: str) -> None:

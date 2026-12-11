@@ -1,5 +1,8 @@
 from selenium.webdriver.chrome.webdriver import WebDriver
 from pages.profiles_page import ProfilesPage
+import pytest
+
+pytestmark = pytest.mark.ui
 
 
 def test_create_profile_in_folder_and_check_all_profiles(driver: WebDriver) -> None:

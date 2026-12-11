@@ -1,13 +1,17 @@
+import pytest
 import requests
+
 from config import BASE_URL, TOKEN
+
+pytestmark = pytest.mark.api
 
 
 def test_export_profiles_csv() -> None:
     headers: dict[str, str] = {"Authorization": f"Bearer {TOKEN}"}
     payload: dict[str, list[str]] = {
         "browsersIds": [
-            "6b0bd87af1e7532cfb4f25db",
-            "6b0bd7709c7e8275bdd15f9c",
+            "6afda4bbc5ff53ddaf467adb",
+            "6afd8c3e1ab750da817c4cbb",
         ]
     }
     response: requests.Response = requests.post(

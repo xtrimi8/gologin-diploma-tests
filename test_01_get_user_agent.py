@@ -1,5 +1,8 @@
 import requests
 from config import BASE_URL, TOKEN
+import pytest
+
+pytestmark = pytest.mark.api
 
 
 def test_get_latest_user_agent_win() -> None:

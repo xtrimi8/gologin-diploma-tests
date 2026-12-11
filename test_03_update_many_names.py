@@ -1,16 +1,20 @@
+import pytest
 import requests
+
 from config import BASE_URL, TOKEN
+
+pytestmark = pytest.mark.api
 
 
 def test_update_many_profiles_names() -> None:
     headers: dict[str, str] = {"Authorization": f"Bearer {TOKEN}"}
     payload: list[dict[str, str]] = [
         {
-            "profileId": "6b0bd87af1e7532cfb4f25db",
+            "profileId": "6afda4bbc5ff53ddaf467adb",
             "name": "API_Test_Profile_14",
         },
         {
-            "profileId": "6b0bd7709c7e8275bdd15f9c",
+            "profileId": "6afd8c3e1ab750da817c4cbb",
             "name": "API_Test_Profile_13",
         },
     ]

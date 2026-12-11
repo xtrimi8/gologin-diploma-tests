@@ -1,5 +1,8 @@
 import requests
 from config import BASE_URL, TOKEN
+import pytest
+
+pytestmark = pytest.mark.api
 
 
 def test_delete_folder_wrong_url() -> None:
