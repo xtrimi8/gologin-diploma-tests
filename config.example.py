@@ -1,0 +1,2 @@
+TOKEN = 'your_token_here'
+API_TOKEN = 'your_api_token_here'

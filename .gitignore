@@ -7,3 +7,4 @@ allure-report/
 .idea/
 .vscode/
 *.log
+config.py
